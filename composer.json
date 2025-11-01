@@ -1,0 +1,7 @@
+{
+    "name": "financier/plateforme-paiements",
+    "description": "Plateforme de gestion des paiements d'activités",
+    "require": {
+        "tecnickcom/tcpdf": "*"
+    }
+}

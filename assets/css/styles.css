@@ -1,0 +1,1092 @@
+/* Réinitialisation (toutes les pages) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Styles pour index.php */
+/* Barre de navigation (utilisée aussi dans autres pages) */
+.navbar {
+    background-color: #003366;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .logo a {
+    color: #fff;
+    font-size: 1.5rem;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.nav-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #007bff;
+}
+
+/* En-tête avec image de fond (index.php) */
+.hero {
+    background: url('../Uploads/gestion4.jpg') no-repeat center center/cover;
+    height: 60vh; /* Hauteur réduite pour l'image de fond */
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-overlay {
+    background: rgba(0, 51, 102, 0.5); /* Overlay éclairci */
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    color: #fff;
+    max-width: 800px;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+/* Section À Propos (index.php) */
+.about-section {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #fff;
+}
+
+.about-content {
+    max-width: 1200px; /* Élargi */
+    margin: 0 auto;
+}
+
+.about-content h2 {
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+    color: #003366;
+}
+
+.about-content p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.about-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    list-style: none;
+    margin-bottom: 40px;
+}
+
+.about-features li {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    color: #333;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.about-features li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.about-features li::before {
+    content: "✔";
+    position: absolute;
+    left: 15px;
+    top: 20px;
+    color: #007bff;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.about-features li span {
+    display: block;
+    margin-left: 30px;
+}
+
+/* Section Fonctionnalités (index.php) */
+.features {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #f8f9fa;
+}
+
+.features h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.feature-item {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.feature-item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.feature-item h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.feature-item p {
+    font-size: 1rem;
+    color: #666;
+}
+
+/* Section Témoignages (index.php) */
+.testimonials-section {
+    padding: 50px 20px;
+    background-color: #f8f9fa;
+    text-align: center;
+}
+
+.testimonials-section h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.testimonial-item {
+    background: #d4eff0;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial-item p {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.testimonial-item h4 {
+    font-size: 1.2rem;
+    color: #003366;
+}
+
+/* Section Statistiques (index.php) */
+.stats-section {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #fff;
+}
+
+.stats-section h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.stat-item h3 {
+    font-size: 2.5rem;
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.stat-item p {
+    font-size: 1.1rem;
+    color: #666;
+}
+
+/* Section Appel à l’Action (index.php) */
+.cta-section {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #003366;
+    color: #fff;
+}
+
+.cta-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.cta-section p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+/* Styles spécifiques pour documents.php */
+.documents-page {
+    font-family: 'Arial', sans-serif;
+    font-size: 12pt;
+}
+
+/* Formulaire et champ Activité (select) */
+.documents-page .form-section {
+    background-color: #f8f9fa;
+    padding: 1cm;
+    border-radius: 0.5cm;
+    margin-bottom: 1cm;
+}
+
+.documents-page .activity-select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+    font-size: 1rem;
+    background: url('../Uploads/gestion6.jpg') no-repeat center center/cover;
+    background-color: rgba(255, 255, 255, 0.8);
+    color: #333 !important;
+    cursor: pointer;
+}
+
+.documents-page .activity-select option {
+    background: #fff;
+    color: #333 !important;
+}
+
+/* Bouton Document */
+.documents-page .document-button {
+    background: url('../Uploads/gestion8.jpg') no-repeat center center/cover;
+    color: #fff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    position: relative;
+    cursor: pointer;
+    margin: 0.2cm;
+}
+
+.documents-page .document-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 51, 102, 0.6);
+    z-index: 1;
+}
+
+.documents-page .document-button span {
+    position: relative;
+    z-index: 2;
+    font-weight: bold;
+}
+
+/* En-tête des documents */
+.documents-page .document-section {
+    margin-bottom: 2cm;
+    page-break-after: always;
+}
+
+.documents-page .document-header {
+    margin-bottom: 20px;
+}
+
+.documents-page .header-left {
+    text-align: left;
+    font-size: 8pt;
+}
+
+.documents-page .header-left p {
+    margin: 2px 0;
+}
+
+.documents-page .header-right {
+    text-align: right;
+    font-size: 8pt;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    height: 100%;
+}
+
+.documents-page .header-right p {
+    margin: 2px 0;
+}
+
+.documents-page .header-right h4 {
+    margin: 10px 0;
+    font-size: 10pt;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.documents-page .header-subtitle {
+    font-size: 8pt;
+    margin: 5px 0;
+}
+
+.documents-page .header-reference {
+    font-size: 8pt;
+    margin: 2px 0;
+}
+
+/* Tableaux */
+.documents-page .table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1cm;
+}
+
+.documents-page .table th,
+.documents-page .table td {
+    border: 1px solid black;
+    padding: 6px;
+    text-align: left;
+    font-size: 10pt;
+}
+
+.documents-page .table th {
+    background-color: transparent !important;
+    font-weight: bold;
+    text-align: center;
+}
+
+.documents-page .amount-text {
+    margin-top: 10px;
+    font-size: 10pt;
+    font-style: italic;
+}
+
+.documents-page .report-row,
+.documents-page .carry-forward-row {
+    font-weight: bold;
+    background-color: #e8e8e8;
+}
+
+/* Signatures */
+.documents-page .signatures {
+    margin-top: 20px;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.documents-page .signatures.row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.documents-page .signatures.row .col-6 {
+    font-size: 1rem;
+    margin: 10px 0;
+}
+
+/* Styles pour l'impression */
+@media print {
+    .documents-page .no-print,
+    .documents-page .navbar,
+    .documents-page .footer,
+    .documents-page .form-section {
+        display: none !important;
+    }
+    .documents-page .container {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+    }
+    .documents-page .document-section {
+        margin: 20px;
+        page-break-before: always;
+    }
+    .documents-page .document-section:first-child {
+        page-break-before: avoid;
+    }
+    .documents-page .document-header {
+        margin-bottom: 15px;
+    }
+    .documents-page .header-left,
+    .documents-page .header-right {
+        font-size: 8pt;
+    }
+    .documents-page .header-left p,
+    .documents-page .header-right p {
+        margin: 2px 0;
+    }
+    .documents-page .header-right h4 {
+        margin: 10px 0;
+        font-size: 10pt;
+        text-align: center;
+    }
+    .documents-page .header-subtitle,
+    .documents-page .header-reference {
+        font-size: 8pt;
+    }
+    .documents-page .table {
+        width: 100%;
+        font-size: 10pt;
+        page-break-inside: auto;
+        border-collapse: collapse;
+    }
+    .documents-page .table th,
+    .documents-page .table td {
+        border: 1px solid #000;
+        padding: 6px;
+    }
+    .documents-page .table tr {
+        page-break-inside: avoid;
+        page-break-after: auto;
+    }
+    .documents-page .signatures {
+        margin-top: 15px;
+        font-size: 10pt;
+    }
+    .documents-page .signatures.row {
+        display: flex;
+        justify-content: space-between;
+    }
+    .documents-page .report-row,
+    .documents-page .carry-forward-row {
+        font-weight: bold;
+        background-color: #f0f0f0;
+    }
+    .documents-page .amount-text {
+        margin-top: 10px;
+        font-size: 10pt;
+    }
+    @page {
+        margin: 0.5cm;
+    }
+}
+/* Styles pour roles_activites.php */
+/* Formulaire Activité */
+.activity-form {
+   /* background: url('../Uploads/gestion6.jpg') no-repeat center center/cover;*/
+    position: relative;
+    padding: 30px;
+    border-radius: 10px;
+    color: #fff;
+}
+
+.activity-form::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: white;
+    z-index: 1;
+}
+
+.activity-form * {
+    position: relative;
+    z-index: 2;
+}
+
+.activity-form h2,
+.activity-form label {
+    color: #000;
+}
+
+.activity-form input,
+.activity-form select,
+.activity-form textarea {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Champ Participant (select) */
+.participant-select {
+    padding: 12px;
+    border: 1px solid #ccc; /* Bordure visible */
+    border-radius: 5px;
+    width: 100%;
+    font-size: 1rem;
+    background: url('../Uploads/gestion7.jpg') no-repeat center center/cover;
+    background-color: rgba(255, 255, 255, 0.8); /* Fond semi-transparent */
+    color: #333;
+    cursor: pointer; /* Indique que c’est cliquable */
+}
+
+.participant-select option {
+    background: #fff;
+    color: #333;
+}
+
+/* Styles pour login.php, register.php, participant.php, activity.php */
+.form-section {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.form-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.error {
+    color: red;
+    margin-bottom: 20px;
+}
+
+.success {
+    color: green;
+    margin-bottom: 20px;
+}
+
+/* Bouton (toutes les pages) */
+.btn-primary {
+    background-color: #007bff;
+    color: #fff;
+    padding: 12px 25px;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+
+/* Styles pour tableaux (documents.php, roles_activites.php, participant.php, activity.php) */
+.list-section {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.list-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #003366;
+    color: #fff;
+}
+
+tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+tr:hover {
+    background-color: #e9ecef;
+}
+
+td a {
+    color: #007bff;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+td a:hover {
+    text-decoration: underline;
+}
+
+/* Pied de page (toutes les pages) */
+.footer {
+    background-color: #003366;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.footer-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.footer-links li a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive (toutes les pages) */
+@media (max-width: 768px) {
+    .hero {
+        height: 50vh; /* Encore réduit pour petits écrans */
+    }
+
+    .hero-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .form-section {
+        max-width: 90%;
+    }
+
+    .about-content h2,
+    .testimonials-section h2,
+    .stats-section h2,
+    .cta-section h2,
+    .features h2,
+    .list-section h2,
+    .dashboard-section h2 {
+        font-size: 1.8rem;
+    }
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+header {
+    background-color: #003366;
+    color: #fff;
+    padding: 10px 0;
+}
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+header nav ul li {
+    margin: 0 15px;
+}
+header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+header nav ul li a:hover {
+    text-decoration: underline;
+}
+.form-section, .list-section {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.form-group {
+    margin-bottom: 15px;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.activity-select, .participant-select {
+    cursor: pointer;
+    background-color: #fff;
+}
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #5210eb;
+}
+.btn-primary {
+    background-color: #5210eb;
+}
+.btn-secondary {
+    background-color: #5210eb;
+}
+.btn:hover {
+    opacity: 0.9;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+table th, table td {
+    border: 1px solid #000;
+    padding: 8px;
+    text-align: left;
+}
+table th {
+    background-color: #003366;
+    color: #fff;
+}
+.error {
+    color: red;
+    margin-bottom: 10px;
+}
+.success {
+    color: green;
+    margin-bottom: 10px;
+}
+.document-details p {
+    margin: 5px 0;
+}
+.signatures {
+    margin-top: 20px;
+}
+.report-row, .carry-forward-row {
+    font-weight: bold;
+}
+.document-button {
+    margin-right: 10px;
+}
+@media print {
+    .no-print {
+        display: none;
+    }
+    body {
+        background-color: #fff;
+    }
+    .list-section {
+        box-shadow: none;
+        margin: 0;
+        padding: 0;
+    }
+}
+footer {
+    text-align: center;
+    padding: 10px 0;
+    background-color: #003366;
+    color: #fff;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+body {
+    background-color: #f1f5f9;
+    font-family: 'Arial', sans-serif;
+}
+
+.navbar {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.table {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.table th {
+    background-color: #2563eb;
+    color: #333;
+    text-align: center;
+    padding: 14px;
+    font-weight: 600;
+}
+
+.table td {
+    vertical-align: middle;
+    padding: 12px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.table tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+.table tr:hover {
+    background-color: #e5e7eb;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    border-color:  #25eb99;
+    border-radius: 6px;
+    padding: 10px 20px;
+    transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-secondary {
+    border-radius: 6px;
+    padding: 10px 20px;
+}
+
+.alert {
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin-top: 30px;
+}
+
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.document-container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+@media print {
+    .no-print { display: none; }
+    body { margin: 0; }
+    .document-container { padding: 20px; }
+}
+/* -------- Tableau de bord avec menu latéral -------- */
+.dashboard-container {
+    display: flex;
+    max-width: 1200px;
+    /*margin: 50px 0 50px 50px; Supprime centrage, aligne à gauche */
+    padding: 0 20px 20px 0; 
+    margin: 5px 50px 50px 0;
+}
+
+.sidebar {
+    width: 250px; 
+    background-color: #003366;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin: 0; 
+}
+
+.sidebar h3 {
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin: 15px 0;
+}
+
+.sidebar ul li a {
+    text-decoration: none;
+    color: #fafcfd;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.sidebar ul li a:hover {
+    text-decoration: underline;
+}
+
+.main-content {
+    flex: 1;
+}
+
+.main-content h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.list-section table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.list-section th, .list-section td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.list-section th {
+    background-color: #08118d;
+    font-weight: bold;
+}
+#dynamic-content {
+    margin-top: 20px;
+}
+
+.main-content {
+    flex: 1;
+    min-width: 0; /* utile pour éviter des débordements dans les flex */
+    padding: 10px;
+}
+.img {
+    max-width: 700px;
+    width: 90%;
+    
+}
+/* Surcharge pour le footer avec bg-light */
+footer.bg-light {
+    background-color: #003366 !important;
+    color: #fff !important;
+}
+/* --- Statistiques (petites cartes) --- */
+.stat-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    max-width: 700px;
+}
+
+.card.stat {
+    background-color: #f0f0f0;
+    border-left: 5px solid #4b7bec;
+    border-radius: 8px;
+    padding: 15px 20px;
+    width: 25%;
+    min-width: 150px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card.stat h4 {
+    margin-bottom: 10px;
+    color: #333;
+    font-size: 1rem;
+}
+
+.card.stat p {
+    font-size: 1.5rem;
+    color: #08118d;
+    font-weight: bold;
+}

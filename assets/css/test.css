@@ -1,0 +1,53 @@
+.sidebar {
+    width: 250px;
+    background-color: #003366;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-right: 30px;
+    position: relative;
+    overflow: visible;
+    z-index: 1;
+}
+.dashboard-container {
+    display: flex;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+    overflow: visible;
+    position: relative;
+    z-index: 1;
+    /*flex-wrap: wrap;*/
+    gap: 20px;
+}
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    overflow: visible;
+}
+.modal.fade {
+    display: none !important;
+}
+.modal.show {
+    display: block !important;
+}
+.modal-content {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    z-index: 1055;
+}
+.modal-content .form-control {
+    font-size: 1rem;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+}
+footer.bg-light {
+    background-color: #003366 !important;
+    color: #fff !important;
+}
